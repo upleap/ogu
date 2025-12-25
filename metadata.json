@@ -1,0 +1,5 @@
+{
+  "name": "syn.ogu",
+  "description": "A minimalist, Supabase-inspired username generator powered by Gemini AI.",
+  "requestFramePermissions": []
+}
